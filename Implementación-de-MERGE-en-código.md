@@ -1,4 +1,3 @@
-# Implementación de MERGE en código
 ```
  package algoritmob1;
 
