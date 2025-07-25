@@ -28,5 +28,5 @@ public class Pseudoaleatorios {
 }
 
 ```
-![Imagen de la ejecución](https://raw.githubusercontent.com/andres726127/An-lisis-de-Algoritmos/refs/heads/main/carpeta_nueva/imagen.png)
+![Imagen de la ejecución](https://raw.githubusercontent.com/andres726127/An-lisis-de-Algoritmos/refs/heads/main/carpeta_nueva/Pseudonumeros.png)
 
